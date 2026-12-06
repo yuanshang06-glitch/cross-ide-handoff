@@ -1,0 +1,3 @@
+interface:
+  display_name: "Cross-IDE Handoff"
+  short_description: "Route independent reviews and handoffs"
